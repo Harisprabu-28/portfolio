@@ -40,8 +40,8 @@ export default function Navbar() {
             duration={600}
             className="cursor-pointer flex items-center gap-2.5 group"
           >
-            <div className="w-9 h-9 rounded-lg bg-primary flex items-center justify-center shadow-[0_0_12px_rgba(250,204,21,0.25)]">
-              <span className="text-bg font-extrabold text-sm tracking-tighter">HP</span>
+            <div className="w-9 h-9 rounded-lg bg-forest border border-sage/45 flex items-center justify-center shadow-[0_4px_14px_rgba(8,18,13,0.35)]">
+              <span className="text-ivory font-extrabold text-sm tracking-tighter">HP</span>
             </div>
             <span className="text-text-primary font-bold text-sm tracking-[0.12em] uppercase group-hover:text-primary transition-colors">
               Haris Prabu

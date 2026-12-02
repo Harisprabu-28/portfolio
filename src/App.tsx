@@ -13,7 +13,7 @@ import Footer from './components/Footer'
 export default function App() {
   return (
     <IntroProvider>
-      <div className="min-h-screen bg-bg text-text-primary overflow-x-hidden">
+      <div className="min-h-screen page-ambient-bg text-text-primary overflow-x-hidden">
         <IntroAnimation />
         <Navbar />
         <main>

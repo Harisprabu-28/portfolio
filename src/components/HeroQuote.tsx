@@ -34,7 +34,7 @@ export default function HeroQuote() {
       animate={introComplete ? { opacity: 1, x: 0 } : { opacity: 0, x: -25 }}
       transition={{ delay: introComplete ? taglineDelay : 0, duration: 0.4, ease: 'easeOut' }}
     >
-      <div className="p-3 sm:p-3.5 rounded-xl bg-[#141414]/75 border border-white/10 backdrop-blur-md shadow-2xl hover:border-primary/40 transition-colors">
+      <div className="p-3 sm:p-3.5 rounded-xl bg-surface/55 border border-ivory/15 backdrop-blur-md shadow-[0_8px_28px_rgba(8,18,13,0.35),inset_0_1px_0_rgba(199,203,184,0.1)] hover:border-sage/55 transition-colors">
         {/* Animated Proverb Text */}
         <div className="overflow-hidden min-h-[50px] flex flex-col justify-center">
           <AnimatePresence mode="wait">

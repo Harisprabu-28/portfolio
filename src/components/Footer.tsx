@@ -10,8 +10,8 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Brand */}
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-              <span className="text-bg font-extrabold text-xs">HP</span>
+            <div className="w-8 h-8 rounded-lg bg-forest border border-sage/40 flex items-center justify-center">
+              <span className="text-ivory font-extrabold text-xs">HP</span>
             </div>
             <span className="text-text-secondary text-sm">
               © {new Date().getFullYear()} Crafted with care by Haris Prabu.
@@ -60,7 +60,7 @@ export default function Footer() {
               to="hero"
               smooth
               duration={800}
-              className="ml-4 w-9 h-9 rounded-full border border-border flex items-center justify-center text-text-tertiary hover:text-primary hover:border-primary transition-all cursor-pointer"
+              className="ml-4 w-9 h-9 rounded-full border border-border bg-surface/40 backdrop-blur-sm flex items-center justify-center text-text-tertiary hover:text-ivory hover:border-sage/60 hover:bg-forest/35 transition-all cursor-pointer"
               aria-label="Back to top"
             >
               <FaArrowUp className="text-sm" />

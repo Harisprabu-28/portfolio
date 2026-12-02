@@ -5,10 +5,10 @@ import { projects, projectCategories } from '../data/data'
 import SectionHeading from './SectionHeading'
 
 const categoryColorMap: Record<string, string> = {
-  AI: 'bg-purple-500/10 text-purple-400 border-purple-500/20',
-  Web: 'bg-blue-500/10 text-blue-400 border-blue-500/20',
-  IoT: 'bg-green-500/10 text-green-400 border-green-500/20',
-  Other: 'bg-orange-500/10 text-orange-400 border-orange-500/20',
+  AI: 'bg-forest/55 text-ivory border-sage/45',
+  Web: 'bg-surface/75 text-ivory border-ivory/25',
+  IoT: 'bg-surface-elevated/65 text-ivory border-sage/40',
+  Other: 'bg-sage/25 text-ivory border-sage/35',
 }
 
 export default function Projects() {
@@ -62,7 +62,7 @@ export default function Projects() {
                 href={project.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group glass-card p-6 flex flex-col cursor-pointer transition-all duration-300 hover:border-primary/60 hover:shadow-[0_8px_32px_rgba(250,204,21,0.18)] hover:-translate-y-1.5"
+                className="group glass-card p-6 flex flex-col cursor-pointer transition-all duration-300 hover:border-sage/60 hover:shadow-[0_12px_36px_rgba(8,18,13,0.45)] hover:-translate-y-1.5"
                 initial={{ opacity: 0, y: 25 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, delay: i * 0.08 }}
@@ -85,7 +85,7 @@ export default function Projects() {
                       <FaExternalLinkAlt className="text-xs opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0" />
                     </h3>
                   </div>
-                  <div className="p-2 rounded-xl bg-surface border border-border text-text-tertiary group-hover:text-primary group-hover:border-primary/40 group-hover:bg-primary-dim transition-all flex-shrink-0">
+                  <div className="p-2 rounded-xl bg-surface-elevated/55 border border-border text-text-tertiary group-hover:text-ivory group-hover:border-sage/55 group-hover:bg-forest/45 transition-all flex-shrink-0">
                     <FaGithub className="text-xl" />
                   </div>
                 </div>
@@ -96,11 +96,11 @@ export default function Projects() {
                 </p>
 
                 {/* Tech Stack */}
-                <div className="flex flex-wrap gap-2 pt-2 border-t border-border/50">
+                <div className="flex flex-wrap gap-2 pt-2 border-t border-border/70">
                   {project.tech.map((t) => (
                     <span
                       key={t}
-                      className="px-2.5 py-1 rounded-md text-xs font-medium bg-surface-elevated text-text-tertiary border border-border group-hover:border-primary/20 transition-colors"
+                      className="px-2.5 py-1 rounded-md text-xs font-medium bg-surface-elevated/55 text-text-tertiary border border-border group-hover:border-sage/45 group-hover:text-text-secondary transition-colors"
                     >
                       {t}
                     </span>

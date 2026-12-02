@@ -25,7 +25,7 @@ export default function Certifications() {
               href={socialLinks.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="cert-badge group block cursor-pointer transition-all duration-300 hover:border-primary/60 hover:bg-surface-elevated hover:shadow-[0_4px_25px_rgba(250,204,21,0.15)] hover:-translate-y-1"
+              className="cert-badge group block cursor-pointer transition-all duration-300 hover:border-sage/60 hover:shadow-[0_10px_28px_rgba(8,18,13,0.4)] hover:-translate-y-1"
               variants={{
                 hidden: { opacity: 0, y: 20, scale: 0.97 },
                 visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.4 } },
@@ -33,8 +33,8 @@ export default function Certifications() {
             >
               <div className="flex items-start justify-between gap-3">
                 <div className="flex items-start gap-3 min-w-0">
-                  <div className="w-8 h-8 rounded-lg bg-primary-dim flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:bg-primary/20 transition-colors">
-                    <FaCertificate className="text-primary text-sm" />
+                  <div className="w-8 h-8 rounded-lg bg-forest/45 border border-sage/30 flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:bg-forest/70 group-hover:border-sage/50 transition-colors">
+                    <FaCertificate className="text-ivory text-sm" />
                   </div>
                   <div className="min-w-0">
                     <h3 className="text-text-primary text-sm font-semibold leading-snug group-hover:text-primary transition-colors">

@@ -18,7 +18,7 @@ export default function SectionHeading({ title, subtitle }: SectionHeadingProps)
         {title.split(' ').map((word, i) => (
           <span key={i}>
             {i === 0 ? (
-              <span className="text-gradient-yellow">{word}</span>
+              <span className="text-gradient-accent">{word}</span>
             ) : (
               <span className="text-text-primary"> {word}</span>
             )}
@@ -37,7 +37,7 @@ export default function SectionHeading({ title, subtitle }: SectionHeadingProps)
         </motion.p>
       )}
       <motion.div
-        className="mt-6 mx-auto w-20 h-1 rounded-full bg-primary"
+        className="mt-6 mx-auto w-20 h-1 rounded-full bg-gradient-to-r from-forest via-sage to-ivory/80"
         initial={{ scaleX: 0 }}
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true }}

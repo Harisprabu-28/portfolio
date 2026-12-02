@@ -84,31 +84,31 @@ export default function Contact() {
       icon: FaGithub,
       label: 'GitHub',
       href: socialLinks.github,
-      color: 'hover:text-white',
+      color: 'hover:text-ivory',
     },
     {
       icon: FaLinkedin,
       label: 'LinkedIn',
       href: socialLinks.linkedin,
-      color: 'hover:text-blue-400',
+      color: 'hover:text-ivory',
     },
     {
       icon: SiLeetcode,
       label: 'LeetCode',
       href: socialLinks.leetcode,
-      color: 'hover:text-yellow-500',
+      color: 'hover:text-ivory',
     },
     {
       icon: FaEnvelope,
       label: 'Email',
       href: `mailto:${socialLinks.email}`,
-      color: 'hover:text-primary',
+      color: 'hover:text-ivory',
     },
     {
       icon: FaPhoneAlt,
       label: 'Phone Call',
       href: socialLinks.phoneTel,
-      color: 'hover:text-primary',
+      color: 'hover:text-ivory',
     },
   ]
 
@@ -139,8 +139,8 @@ export default function Contact() {
                     exit={{ opacity: 0, scale: 0.8 }}
                     transition={{ type: 'spring', stiffness: 200 }}
                   >
-                    <div className="w-16 h-16 rounded-full bg-green-500/20 flex items-center justify-center">
-                      <FaCheck className="text-green-400 text-2xl" />
+                    <div className="w-16 h-16 rounded-full bg-forest/50 border border-sage/45 flex items-center justify-center">
+                      <FaCheck className="text-ivory text-2xl" />
                     </div>
                     <p className="text-text-primary font-semibold text-lg">
                       Message sent successfully.
@@ -151,7 +151,7 @@ export default function Contact() {
                     <button
                       type="button"
                       onClick={() => setStatus('idle')}
-                      className="mt-2 px-4 py-2 rounded-xl bg-surface-elevated border border-border text-text-secondary text-xs hover:text-text-primary transition-colors cursor-pointer"
+                      className="mt-2 px-4 py-2 rounded-xl bg-surface-elevated/60 border border-border text-text-secondary text-xs hover:text-text-primary hover:border-sage/50 transition-colors cursor-pointer"
                     >
                       Send another message
                     </button>
@@ -166,12 +166,12 @@ export default function Contact() {
                     exit={{ opacity: 0 }}
                   >
                     {status === 'error' && (
-                      <div className="p-3.5 rounded-xl bg-red-500/10 border border-red-500/30 text-red-400 text-xs font-medium flex items-center justify-between">
+                      <div className="p-3.5 rounded-xl bg-surface-elevated/80 border border-ivory/35 text-ivory text-xs font-medium flex items-center justify-between">
                         <span>{errorMessage || 'Something went wrong. Please try again.'}</span>
                         <button
                           type="button"
                           onClick={() => setStatus('idle')}
-                          className="text-red-400 hover:text-red-300 ml-2 font-bold cursor-pointer"
+                          className="text-ivory hover:text-text-secondary ml-2 font-bold cursor-pointer"
                         >
                           ✕
                         </button>
@@ -193,7 +193,7 @@ export default function Contact() {
                         onChange={(e) =>
                           setForm((f) => ({ ...f, name: e.target.value }))
                         }
-                        className="w-full px-4 py-3 rounded-xl bg-surface-elevated border border-border text-text-primary text-sm placeholder:text-text-tertiary focus:outline-none focus:border-primary transition-colors disabled:opacity-50"
+                        className="w-full px-4 py-3 rounded-xl bg-bg/55 border border-border text-text-primary text-sm placeholder:text-text-tertiary focus:outline-none focus:border-sage focus:bg-bg/75 transition-colors disabled:opacity-50"
                         placeholder="Your name"
                       />
                     </div>
@@ -213,7 +213,7 @@ export default function Contact() {
                         onChange={(e) =>
                           setForm((f) => ({ ...f, email: e.target.value }))
                         }
-                        className="w-full px-4 py-3 rounded-xl bg-surface-elevated border border-border text-text-primary text-sm placeholder:text-text-tertiary focus:outline-none focus:border-primary transition-colors disabled:opacity-50"
+                        className="w-full px-4 py-3 rounded-xl bg-bg/55 border border-border text-text-primary text-sm placeholder:text-text-tertiary focus:outline-none focus:border-sage focus:bg-bg/75 transition-colors disabled:opacity-50"
                         placeholder="your@email.com"
                       />
                     </div>
@@ -233,7 +233,7 @@ export default function Contact() {
                         onChange={(e) =>
                           setForm((f) => ({ ...f, message: e.target.value }))
                         }
-                        className="w-full px-4 py-3 rounded-xl bg-surface-elevated border border-border text-text-primary text-sm placeholder:text-text-tertiary focus:outline-none focus:border-primary transition-colors resize-none disabled:opacity-50"
+                        className="w-full px-4 py-3 rounded-xl bg-bg/55 border border-border text-text-primary text-sm placeholder:text-text-tertiary focus:outline-none focus:border-sage focus:bg-bg/75 transition-colors resize-none disabled:opacity-50"
                         placeholder="What's on your mind?"
                       />
                     </div>
@@ -290,7 +290,7 @@ export default function Contact() {
                     href={s.href}
                     target={s.href.startsWith('mailto') || s.href.startsWith('tel') ? undefined : '_blank'}
                     rel="noopener noreferrer"
-                    className={`flex items-center gap-2.5 p-3.5 rounded-xl bg-surface border border-border text-text-secondary text-sm font-medium transition-all hover:border-primary/30 hover:bg-surface-elevated ${s.color}`}
+                    className={`flex items-center gap-2.5 p-3.5 rounded-xl bg-surface/45 backdrop-blur-md border border-border text-text-secondary text-sm font-medium transition-all hover:border-sage/55 hover:bg-forest/40 ${s.color}`}
                   >
                     <s.icon className="text-base flex-shrink-0" />
                     <span className="truncate">{s.label}</span>
@@ -300,21 +300,21 @@ export default function Contact() {
             </div>
 
             <div className="grid sm:grid-cols-2 gap-4">
-              <div className="p-5 rounded-xl bg-surface border border-border">
+              <div className="p-5 rounded-xl bg-surface/45 backdrop-blur-md border border-border">
                 <p className="text-text-tertiary text-xs uppercase tracking-wider font-semibold mb-2 flex items-center gap-1.5">
-                  <FaEnvelope className="text-primary text-xs" /> Email
+                  <FaEnvelope className="text-ivory text-xs" /> Email
                 </p>
                 <a
                   href={`mailto:${socialLinks.email}`}
-                  className="text-primary font-medium text-sm hover:underline block truncate"
+                  className="text-ivory font-medium text-sm hover:underline block truncate"
                 >
                   {socialLinks.email}
                 </a>
               </div>
 
-              <div className="p-5 rounded-xl bg-surface border border-border">
+              <div className="p-5 rounded-xl bg-surface/45 backdrop-blur-md border border-border">
                 <p className="text-text-tertiary text-xs uppercase tracking-wider font-semibold mb-2 flex items-center gap-1.5">
-                  <FaPhoneAlt className="text-primary text-xs" /> Phone
+                  <FaPhoneAlt className="text-ivory text-xs" /> Phone
                 </p>
                 <a
                   href={socialLinks.phoneTel}

@@ -69,13 +69,13 @@ export default function IntroAnimation() {
       {visible && (
         <motion.div
           onClick={dismiss}
-          className="fixed inset-0 z-[100] bg-[#0A0A0A] flex flex-col items-center justify-center cursor-pointer select-none px-4"
+          className="fixed inset-0 z-[100] bg-bg flex flex-col items-center justify-center cursor-pointer select-none px-4"
           initial={{ opacity: 1 }}
           exit={{ opacity: 0, scale: 1.02 }}
           transition={{ duration: 0.6, ease: 'easeInOut' }}
         >
           {/* Subtle background glow */}
-          <div className="absolute w-96 h-96 rounded-full bg-primary/10 blur-[120px] pointer-events-none" />
+          <div className="absolute w-96 h-96 rounded-full bg-forest/25 blur-[120px] pointer-events-none" />
 
           {/* Letter by letter reveal */}
           <motion.div
@@ -94,7 +94,7 @@ export default function IntroAnimation() {
                 <motion.span
                   key={index}
                   variants={letterVariants}
-                  className="text-4xl sm:text-6xl md:text-7xl tracking-[0.08em] text-primary drop-shadow-[0_0_25px_rgba(250,204,21,0.55)]"
+                  className="text-4xl sm:text-6xl md:text-7xl tracking-[0.08em] text-ivory drop-shadow-[0_4px_20px_rgba(30,58,46,0.6)]"
                   style={{ fontFamily: "'Stardos Stencil', serif", fontWeight: 700 }}
                 >
                   {char}
@@ -110,11 +110,11 @@ export default function IntroAnimation() {
             transition={{ delay: 1.2, duration: 0.5 }}
             className="mt-4 flex items-center gap-3"
           >
-            <div className="w-8 h-[1px] bg-primary/40" />
+            <div className="w-8 h-[1px] bg-sage/60" />
             <p className="text-xs sm:text-sm font-semibold tracking-[0.3em] uppercase text-text-secondary">
               Software Developer
             </p>
-            <div className="w-8 h-[1px] bg-primary/40" />
+            <div className="w-8 h-[1px] bg-sage/60" />
           </motion.div>
 
           {/* Skip hint */}

@@ -79,8 +79,8 @@ export default function About() {
           >
             <div className="glass-card p-8">
               <div className="flex items-center gap-3 mb-6">
-                <div className="w-12 h-12 rounded-xl bg-primary-dim flex items-center justify-center">
-                  <FaGraduationCap className="text-primary text-xl" />
+                <div className="w-12 h-12 rounded-xl bg-forest/45 border border-sage/35 flex items-center justify-center">
+                  <FaGraduationCap className="text-ivory text-xl" />
                 </div>
                 <div>
                   <h3 className="text-text-primary font-bold text-lg">Education</h3>
@@ -89,7 +89,7 @@ export default function About() {
               </div>
 
               <div className="space-y-5">
-                <div className="p-5 rounded-xl bg-surface-elevated border border-border">
+                <div className="p-5 rounded-xl bg-surface-elevated/45 border border-border backdrop-blur-sm">
                   <h4 className="text-text-primary font-bold text-base leading-snug">
                     B.Tech Information Technology | 2024–2028 Batch | M. Kumarasamy College of Engineering (MKCE)
                   </h4>
@@ -98,14 +98,14 @@ export default function About() {
                     <span className="text-xs font-medium text-text-tertiary uppercase tracking-wider">
                       Academic Standing
                     </span>
-                    <span className="px-3 py-1 rounded-full bg-primary-dim text-primary text-sm font-semibold border border-primary/20">
+                    <span className="px-3 py-1 rounded-full bg-forest/50 text-ivory text-sm font-semibold border border-sage/40">
                       CGPA: 7.60
                     </span>
                   </div>
                 </div>
 
                 {/* Career Focus */}
-                <div className="p-5 rounded-xl border border-border bg-surface/50">
+                <div className="p-5 rounded-xl border border-border bg-bg/45 backdrop-blur-sm">
                   <h4 className="text-text-secondary text-xs uppercase tracking-wider font-semibold mb-3.5">
                     Career Focus
                   </h4>
@@ -113,7 +113,7 @@ export default function About() {
                     {careerFocusList.map((tag) => (
                       <span
                         key={tag}
-                        className="px-3 py-1.5 rounded-full text-xs font-medium bg-surface border border-border text-text-secondary hover:border-primary/40 hover:text-primary transition-colors"
+                        className="px-3 py-1.5 rounded-full text-xs font-medium bg-surface/65 border border-border text-text-secondary hover:border-sage/60 hover:bg-forest/40 hover:text-ivory transition-colors"
                       >
                         {tag}
                       </span>

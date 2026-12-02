@@ -36,18 +36,18 @@ export default function Hero() {
     <section
       id="hero"
       ref={heroRef}
-      className="relative min-h-screen flex flex-col justify-center overflow-hidden bg-[#050505] py-16 lg:py-0 select-none"
+      className="relative min-h-screen flex flex-col justify-center overflow-hidden bg-bg py-16 lg:py-0 select-none"
     >
       {/* ─── Center Studio Spotlight Glow ─── */}
       <div className="hero-spotlight" />
       <div className="hero-photo-halo" />
 
-      {/* ─── Deep Black Edge & Corner Vignette ─── */}
+      {/* ─── Deep Forest Edge & Corner Vignette ─── */}
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            'radial-gradient(ellipse 70% 60% at 50% 50%, transparent 25%, rgba(0, 0, 0, 0.75) 70%, #000000 100%)',
+            'radial-gradient(ellipse 72% 62% at 50% 50%, transparent 25%, rgba(15, 31, 23, 0.65) 72%, #0F1F17 100%)',
         }}
       />
 
@@ -58,8 +58,8 @@ export default function Hero() {
         animate={introComplete ? { opacity: 1, x: 0 } : { opacity: 0, x: -70 }}
         transition={{ delay: introComplete ? floatTagDelay : 0, duration: 0.4, ease: 'easeOut' }}
       >
-        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#141414]/80 border border-white/10 backdrop-blur-md text-[11px] font-semibold tracking-wider text-text-secondary shadow-2xl hover:border-primary/40 hover:text-text-primary transition-all">
-          <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
+        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-surface/60 border border-ivory/15 backdrop-blur-md text-[11px] font-semibold tracking-wider text-text-secondary shadow-[0_8px_24px_rgba(8,18,13,0.35)] hover:border-sage/60 hover:text-text-primary transition-all">
+          <span className="w-1.5 h-1.5 rounded-full bg-ivory animate-pulse" />
           <span>• FULL STACK DEV •</span>
         </div>
       </motion.div>
@@ -71,8 +71,8 @@ export default function Hero() {
         animate={introComplete ? { opacity: 1, x: 0 } : { opacity: 0, x: 70 }}
         transition={{ delay: introComplete ? floatTagDelay + 0.1 : 0, duration: 0.4, ease: 'easeOut' }}
       >
-        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#141414]/80 border border-white/10 backdrop-blur-md text-[11px] font-semibold tracking-wider text-text-secondary shadow-2xl hover:border-primary/40 hover:text-text-primary transition-all">
-          <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
+        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-surface/60 border border-ivory/15 backdrop-blur-md text-[11px] font-semibold tracking-wider text-text-secondary shadow-[0_8px_24px_rgba(8,18,13,0.35)] hover:border-sage/60 hover:text-text-primary transition-all">
+          <span className="w-1.5 h-1.5 rounded-full bg-ivory animate-pulse" />
           <span>• PROBLEM SOLVER •</span>
         </div>
       </motion.div>
@@ -94,7 +94,7 @@ export default function Hero() {
               initial="hidden"
               animate={introComplete ? 'visible' : 'hidden'}
             >
-              <span className="hero-yellow-text">HARIS PRABU</span>
+              <span className="hero-name-gradient">HARIS PRABU</span>
             </motion.h1>
           </div>
 
@@ -109,7 +109,7 @@ export default function Hero() {
                 height: '540px',
                 borderRadius: '50%',
                 background:
-                  'radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.15) 0%, rgba(230, 230, 240, 0.07) 40%, rgba(255, 255, 255, 0) 70%)',
+                  'radial-gradient(circle at 50% 45%, rgba(199, 203, 184, 0.14) 0%, rgba(107, 127, 103, 0.08) 42%, rgba(15, 31, 23, 0) 70%)',
                 filter: 'blur(20px)',
               }}
             />
@@ -122,7 +122,7 @@ export default function Hero() {
                 initial="hidden"
                 animate={introComplete ? 'visible' : 'hidden'}
               >
-                <span className="hero-yellow-text">HARIS PRABU</span>
+                <span className="hero-name-gradient">HARIS PRABU</span>
               </motion.h1>
             </div>
 
@@ -164,7 +164,7 @@ export default function Hero() {
                 height: '320px',
                 borderRadius: '50%',
                 background:
-                  'radial-gradient(circle at 50% 40%, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0) 70%)',
+                  'radial-gradient(circle at 50% 40%, rgba(199, 203, 184, 0.14) 0%, rgba(107, 127, 103, 0.07) 45%, rgba(15, 31, 23, 0) 70%)',
                 filter: 'blur(16px)',
               }}
             />
@@ -216,7 +216,7 @@ export default function Hero() {
               <a
                 href="/resume.pdf"
                 download
-                className="w-8.5 h-8.5 rounded-full border border-border/80 bg-surface/40 backdrop-blur-sm flex items-center justify-center text-text-secondary hover:border-primary hover:text-primary transition-all text-xs"
+                className="w-8.5 h-8.5 rounded-full border border-sage/40 bg-surface/55 backdrop-blur-md flex items-center justify-center text-text-secondary hover:border-ivory/70 hover:text-ivory hover:bg-forest/50 transition-all text-xs"
                 title="Download Resume"
               >
                 <svg
@@ -250,12 +250,12 @@ export default function Hero() {
           <div
             key={i}
             className={`rounded-full transition-all duration-500 ${i === 0
-              ? 'w-2 h-2 bg-primary shadow-[0_0_6px_rgba(250,204,21,0.5)]'
-              : 'w-1.5 h-1.5 bg-white/20'
+              ? 'w-2 h-2 bg-ivory shadow-[0_0_8px_rgba(199,203,184,0.4)]'
+              : 'w-1.5 h-1.5 bg-sage/40'
               }`}
           />
         ))}
-        <div className="w-[1px] h-6 bg-gradient-to-b from-white/15 to-transparent mt-1" />
+        <div className="w-[1px] h-6 bg-gradient-to-b from-sage/45 to-transparent mt-1" />
       </motion.div>
     </section>
   )

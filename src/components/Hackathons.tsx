@@ -34,7 +34,7 @@ export default function Hackathons() {
                   transition={{ duration: 0.6, delay: i * 0.15 }}
                 >
                   {/* Timeline dot */}
-                  <div className="hidden sm:flex absolute left-6 md:left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-primary border-4 border-bg z-10" />
+                  <div className="hidden sm:flex absolute left-6 md:left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-ivory border-4 border-bg shadow-[0_0_10px_rgba(107,127,103,0.4)] z-10" />
 
                   {/* Card */}
                   <div
@@ -43,11 +43,11 @@ export default function Hackathons() {
                     }`}
                   >
                     <div className="flex items-center gap-3 mb-3">
-                      <div className="w-10 h-10 rounded-xl bg-primary-dim flex items-center justify-center">
-                        <Icon className="text-primary" />
+                      <div className="w-10 h-10 rounded-xl bg-forest/45 border border-sage/35 flex items-center justify-center">
+                        <Icon className="text-ivory" />
                       </div>
                       {hack.highlight && (
-                        <span className="px-3 py-1 rounded-full text-xs font-semibold bg-primary-dim text-primary border border-primary/20">
+                        <span className="px-3 py-1 rounded-full text-xs font-semibold bg-forest/45 text-ivory border border-sage/40">
                           {hack.highlight}
                         </span>
                       )}
