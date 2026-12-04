@@ -36,6 +36,7 @@ export default function Hero() {
     <section
       id="hero"
       ref={heroRef}
+      aria-label="Haris Prabu — Software Developer"
       className="relative min-h-screen flex flex-col justify-center overflow-hidden bg-bg py-16 lg:py-0 select-none"
     >
       {/* ─── Center Studio Spotlight Glow ─── */}
@@ -86,24 +87,11 @@ export default function Hero() {
         {/* ─── Big Name + Photo Layered Section ─── */}
         <div className="relative w-full max-w-[1400px] mx-auto flex flex-col items-center justify-center mt-12 sm:mt-16 lg:mt-8">
 
-          {/* ─── Mobile: Name above photo (Step 3) ─── */}
-          <div className="block lg:hidden text-center mb-4">
-            <motion.h1
-              className="hero-name-mobile hero-name"
-              variants={nameVariants}
-              initial="hidden"
-              animate={introComplete ? 'visible' : 'hidden'}
-            >
-              <span className="hero-name-gradient">HARIS PRABU</span>
-            </motion.h1>
-          </div>
+          <div className="relative flex flex-col lg:flex-row items-center justify-center w-full lg:min-h-[440px]">
 
-          {/* ─── Desktop: Name behind photo (Step 3) ─── */}
-          <div className="hidden lg:flex relative items-center justify-center w-full" style={{ minHeight: '440px' }}>
-
-            {/* Radial Spotlight Backlight (Layer 0: Behind Name & Photo) */}
+            {/* Radial Spotlight Backlight (Layer 0: Behind Name & Photo on Desktop) */}
             <div
-              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-0"
+              className="hidden lg:block absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-0"
               style={{
                 width: '540px',
                 height: '540px',
@@ -114,10 +102,10 @@ export default function Hero() {
               }}
             />
 
-            {/* Big name text layer — behind photo (Layer 1: z-10) */}
-            <div className="absolute inset-0 flex items-center justify-center select-none pointer-events-none z-10">
+            {/* Single semantic H1: above photo on mobile, behind photo on desktop (Step 3) */}
+            <div className="text-center mb-4 lg:mb-0 lg:absolute lg:inset-0 flex items-center justify-center select-none pointer-events-none z-10">
               <motion.h1
-                className="hero-name-desktop hero-name"
+                className="hero-name-responsive hero-name"
                 variants={nameVariants}
                 initial="hidden"
                 animate={introComplete ? 'visible' : 'hidden'}
@@ -126,57 +114,40 @@ export default function Hero() {
               </motion.h1>
             </div>
 
-            {/* Photo cutout layer — in front of name (Layer 2: z-20) — Step 2 */}
+            {/* Photo cutout layer — in front of name on desktop (Layer 2: z-20) — Step 2 */}
             <motion.div
-              className="relative z-20"
-              initial={{ opacity: 0, y: 70, scale: 0.96 }}
-              animate={introComplete ? { opacity: 1, y: 0, scale: 1 } : { opacity: 0, y: 70, scale: 0.96 }}
+              className="relative z-20 mb-4 lg:mb-0"
+              initial={{ opacity: 0, y: 55, scale: 0.97 }}
+              animate={introComplete ? { opacity: 1, y: 0, scale: 1 } : { opacity: 0, y: 55, scale: 0.97 }}
               transition={{
                 delay: introComplete ? photoDelay : 0,
                 duration: 0.6,
                 ease: 'easeOut',
               }}
             >
-              <div className="hero-photo-cutout">
+              {/* Mobile Radial Backlight Glow */}
+              <div
+                className="block lg:hidden absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none -z-10"
+                style={{
+                  width: '320px',
+                  height: '320px',
+                  borderRadius: '50%',
+                  background:
+                    'radial-gradient(circle at 50% 40%, rgba(199, 203, 184, 0.14) 0%, rgba(107, 127, 103, 0.07) 45%, rgba(15, 31, 23, 0) 70%)',
+                  filter: 'blur(16px)',
+                }}
+              />
+              <div className="hero-photo-cutout-responsive">
                 <img
                   src="/profile.png"
                   alt="Haris Prabu — Software Developer"
                   className="w-full h-full object-cover object-top"
                 />
                 {/* Bottom soft gradient dissolve */}
-                <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-bg to-transparent pointer-events-none" />
+                <div className="absolute bottom-0 left-0 right-0 h-14 lg:h-20 bg-gradient-to-t from-bg to-transparent pointer-events-none" />
               </div>
             </motion.div>
           </div>
-
-          {/* ─── Mobile: Photo (Step 2) ─── */}
-          <motion.div
-            className="block lg:hidden relative z-20 mb-4"
-            initial={{ opacity: 0, y: 40 }}
-            animate={introComplete ? { opacity: 1, y: 0 } : { opacity: 0, y: 40 }}
-            transition={{ delay: introComplete ? photoDelay : 0, duration: 0.6, ease: 'easeOut' }}
-          >
-            {/* Mobile Radial Backlight Glow */}
-            <div
-              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none -z-10"
-              style={{
-                width: '320px',
-                height: '320px',
-                borderRadius: '50%',
-                background:
-                  'radial-gradient(circle at 50% 40%, rgba(199, 203, 184, 0.14) 0%, rgba(107, 127, 103, 0.07) 45%, rgba(15, 31, 23, 0) 70%)',
-                filter: 'blur(16px)',
-              }}
-            />
-            <div className="hero-photo-cutout-mobile">
-              <img
-                src="/profile.png"
-                alt="Haris Prabu — Software Developer"
-                className="w-full h-full object-cover object-top"
-              />
-              <div className="absolute bottom-0 left-0 right-0 h-14 bg-gradient-to-t from-bg to-transparent pointer-events-none" />
-            </div>
-          </motion.div>
 
           {/* ─── Bottom Action Row: Tagline on Left, CTA on Right (Step 4) ─── */}
           <div className="w-full max-w-[1200px] mx-auto px-4 sm:px-6 mt-4 lg:-mt-10 relative z-30 flex flex-col sm:flex-row items-center justify-between gap-4">

@@ -133,35 +133,12 @@ body {
   animation: revealFromCenter 2.5s cubic-bezier(0.77, 0, 0.175, 1) forwards;
 }
 
-/* ===== Desktop Name ===== */
-.hero-name-desktop {
+/* ===== Responsive Hero Name ===== */
+.hero-name-responsive {
   font-family: 'Stardos Stencil', serif;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: clamp(3rem, 12vw, 9rem);
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  word-spacing: 0.3em;
-  line-height: 1;
-  white-space: nowrap;
-  user-select: none;
-  background: transparent !important;
-  background-color: transparent !important;
-}
-
-.hero-name-word {
-  display: inline-flex;
-}
-
-.hero-name-space {
-  display: inline-block;
-  width: 0.3em;
-}
-
-/* ===== Mobile Name ===== */
-.hero-name-mobile {
-  font-family: 'Stardos Stencil', serif;
   font-size: clamp(2rem, 10.5vw, 3.6rem);
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -173,42 +150,50 @@ body {
   background-color: transparent !important;
 }
 
-/* ===== Photo Cutout ===== */
-.hero-photo-cutout {
+@media (min-width: 1024px) {
+  .hero-name-responsive {
+    font-size: clamp(3rem, 12vw, 9rem);
+    line-height: 1;
+  }
+}
+
+.hero-name-word {
+  display: inline-flex;
+}
+
+.hero-name-space {
+  display: inline-block;
+  width: 0.3em;
+}
+
+/* ===== Responsive Photo Cutout ===== */
+.hero-photo-cutout-responsive {
   position: relative;
-  width: 350px;
-  height: 460px;
+  width: 240px;
+  height: 310px;
+  margin: 0 auto;
   display: flex;
   align-items: flex-end;
   justify-content: center;
   background: transparent;
 }
 
+@media (min-width: 1024px) {
+  .hero-photo-cutout-responsive {
+    width: 350px;
+    height: 460px;
+    margin: 0;
+  }
+}
+
 @media (min-width: 1280px) {
-  .hero-photo-cutout {
+  .hero-photo-cutout-responsive {
     width: 400px;
     height: 510px;
   }
 }
 
-.hero-photo-cutout img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  mask-image: linear-gradient(to bottom, black 78%, transparent 100%);
-  -webkit-mask-image: linear-gradient(to bottom, black 78%, transparent 100%);
-}
-
-.hero-photo-cutout-mobile {
-  position: relative;
-  width: 240px;
-  height: 310px;
-  margin: 0 auto;
-  background: transparent;
-}
-
-.hero-photo-cutout-mobile img {
+.hero-photo-cutout-responsive img {
   width: 100%;
   height: 100%;
   object-fit: cover;

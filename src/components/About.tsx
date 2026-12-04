@@ -42,7 +42,8 @@ export default function About() {
               variants={fadeUp}
               className="text-text-secondary leading-relaxed text-base md:text-lg"
             >
-              I'm a <span className="text-text-primary font-medium">curious builder</span> who
+              I'm <span className="text-text-primary font-medium">Haris Prabu</span>, a{' '}
+              <span className="text-text-primary font-medium">curious builder</span> who
               learns best by shipping real projects. Pursuing{' '}
               <span className="text-text-primary font-medium">B.Tech Information Technology</span> at{' '}
               <span className="text-text-primary font-medium">M. Kumarasamy College of Engineering (MKCE)</span>,
