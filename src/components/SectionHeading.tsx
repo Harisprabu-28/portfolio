@@ -37,7 +37,7 @@ export default function SectionHeading({ title, subtitle }: SectionHeadingProps)
         </motion.p>
       )}
       <motion.div
-        className="mt-6 mx-auto w-20 h-1 rounded-full bg-gradient-to-r from-forest via-sage to-ivory/80"
+        className="mt-6 mx-auto w-20 h-1 rounded-full bg-gradient-to-r from-forest via-sage to-gold/80"
         initial={{ scaleX: 0 }}
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true }}

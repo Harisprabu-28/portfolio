@@ -5,10 +5,10 @@ import { projects, projectCategories } from '../data/data'
 import SectionHeading from './SectionHeading'
 
 const categoryColorMap: Record<string, string> = {
-  AI: 'bg-forest/55 text-ivory border-sage/45',
-  Web: 'bg-surface/75 text-ivory border-ivory/25',
-  IoT: 'bg-surface-elevated/65 text-ivory border-sage/40',
-  Other: 'bg-sage/25 text-ivory border-sage/35',
+  AI: 'bg-forest/55 text-gold border-gold/40',
+  Web: 'bg-surface/75 text-ivory border-gold/30',
+  IoT: 'bg-surface-elevated/65 text-ivory border-sage/45',
+  Other: 'bg-sage/25 text-gold border-gold/35',
 }
 
 export default function Projects() {
@@ -62,7 +62,7 @@ export default function Projects() {
                 href={project.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group glass-card p-6 flex flex-col cursor-pointer transition-all duration-300 hover:border-sage/60 hover:shadow-[0_12px_36px_rgba(8,18,13,0.45)] hover:-translate-y-1.5"
+                className="group glass-card p-6 flex flex-col cursor-pointer transition-all duration-300 hover:border-gold/45 hover:shadow-[0_12px_36px_rgba(8,18,13,0.45)] hover:-translate-y-1.5"
                 initial={{ opacity: 0, y: 25 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, delay: i * 0.08 }}
@@ -80,12 +80,12 @@ export default function Projects() {
                         {project.category}
                       </span>
                     </div>
-                    <h3 className="text-text-primary font-bold text-lg leading-snug group-hover:text-primary transition-colors flex items-center gap-2">
+                    <h3 className="text-text-primary font-bold text-lg leading-snug group-hover:text-gold transition-colors flex items-center gap-2">
                       {project.title}
                       <FaExternalLinkAlt className="text-xs opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0" />
                     </h3>
                   </div>
-                  <div className="p-2 rounded-xl bg-surface-elevated/55 border border-border text-text-tertiary group-hover:text-ivory group-hover:border-sage/55 group-hover:bg-forest/45 transition-all flex-shrink-0">
+                  <div className="p-2 rounded-xl bg-surface-elevated/55 border border-border text-text-tertiary group-hover:text-gold group-hover:border-gold/45 group-hover:bg-forest/45 transition-all flex-shrink-0">
                     <FaGithub className="text-xl" />
                   </div>
                 </div>

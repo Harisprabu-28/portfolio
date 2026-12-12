@@ -110,11 +110,11 @@ export default function IntroAnimation() {
             transition={{ delay: 1.2, duration: 0.5 }}
             className="mt-4 flex items-center gap-3"
           >
-            <div className="w-8 h-[1px] bg-sage/60" />
+            <div className="w-8 h-[1px] bg-gold/55" />
             <p className="text-xs sm:text-sm font-semibold tracking-[0.3em] uppercase text-text-secondary">
               Software Developer
             </p>
-            <div className="w-8 h-[1px] bg-sage/60" />
+            <div className="w-8 h-[1px] bg-gold/55" />
           </motion.div>
 
           {/* Skip hint */}

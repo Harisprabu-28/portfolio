@@ -8,6 +8,9 @@
   --color-forest: #3E5A3F;
   --color-sage: #6B7F67;
   --color-ivory: #C7CBB8;
+  --color-gold: #C5A059;
+  --color-gold-soft: rgba(197, 160, 89, 0.14);
+  --color-gold-border: rgba(197, 160, 89, 0.34);
   --color-border: rgba(107, 127, 103, 0.28);
   --color-primary: #C7CBB8;
   --color-primary-hover: #D6DAC9;
@@ -220,7 +223,7 @@ body {
 }
 
 .glass-card:hover {
-  border-color: rgba(107, 127, 103, 0.44);
+  border-color: var(--color-gold-border);
   background: linear-gradient(
     145deg,
     rgba(30, 58, 46, 0.66) 0%,
@@ -228,7 +231,7 @@ body {
   );
   box-shadow:
     0 14px 36px rgba(8, 18, 13, 0.4),
-    inset 0 1px 0 rgba(199, 203, 184, 0.14);
+    inset 0 1px 0 rgba(197, 160, 89, 0.14);
 }
 
 /* ===== Navbar Glass ===== */
@@ -251,16 +254,25 @@ body {
 /* ===== Section Divider ===== */
 .section-divider {
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(107, 127, 103, 0.32), transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(107, 127, 103, 0.32),
+    rgba(197, 160, 89, 0.22),
+    rgba(107, 127, 103, 0.32),
+    transparent
+  );
 }
 
 /* ===== Button Subtle Elevation ===== */
 .btn-glow {
+  border: 1px solid rgba(197, 160, 89, 0.45);
   box-shadow: 0 2px 10px rgba(8, 18, 13, 0.28);
-  transition: box-shadow 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
+  transition: box-shadow 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
 }
 .btn-glow:hover {
-  box-shadow: 0 6px 20px rgba(107, 127, 103, 0.24);
+  border-color: var(--color-gold);
+  box-shadow: 0 6px 18px rgba(197, 160, 89, 0.16);
 }
 
 /* ===== Project Card Elevation ===== */
@@ -291,13 +303,13 @@ body {
   box-shadow: inset 0 1px 0 rgba(199, 203, 184, 0.06);
 }
 .skill-badge:hover {
-  border-color: rgba(199, 203, 184, 0.36);
+  border-color: var(--color-gold-border);
   background: rgba(62, 90, 63, 0.44);
   color: var(--color-text-primary);
   transform: translateY(-2px);
 }
 .skill-badge svg {
-  color: var(--color-ivory);
+  color: var(--color-gold);
   font-size: 1.25rem;
   flex-shrink: 0;
 }
@@ -317,13 +329,13 @@ body {
   transition: all 0.3s ease;
 }
 .filter-btn:hover {
-  border-color: rgba(199, 203, 184, 0.45);
+  border-color: var(--color-gold-border);
   background: rgba(62, 90, 63, 0.38);
   color: var(--color-text-primary);
 }
 .filter-btn.active {
   background: var(--color-ivory);
-  border-color: var(--color-ivory);
+  border-color: var(--color-gold);
   color: var(--color-bg);
   font-weight: 600;
   box-shadow: 0 4px 16px rgba(8, 18, 13, 0.32);
@@ -343,7 +355,7 @@ body {
   transition: all 0.3s ease;
 }
 .cert-badge:hover {
-  border-color: rgba(199, 203, 184, 0.38);
+  border-color: var(--color-gold-border);
   background: rgba(62, 90, 63, 0.44);
   transform: translateY(-2px);
 }
@@ -360,11 +372,14 @@ body {
   left: 0;
   width: 0;
   height: 2px;
-  background: linear-gradient(90deg, var(--color-sage), var(--color-ivory));
+  background: linear-gradient(90deg, var(--color-sage), var(--color-gold));
   transition: width 0.3s ease;
 }
 .nav-link:hover::after,
 .nav-link.active::after {
   width: 100%;
+}
+.nav-link.active {
+  color: var(--color-text-primary);
 }
 

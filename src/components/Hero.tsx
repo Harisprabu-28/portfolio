@@ -59,8 +59,8 @@ export default function Hero() {
         animate={introComplete ? { opacity: 1, x: 0 } : { opacity: 0, x: -70 }}
         transition={{ delay: introComplete ? floatTagDelay : 0, duration: 0.4, ease: 'easeOut' }}
       >
-        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-surface/60 border border-ivory/15 backdrop-blur-md text-[11px] font-semibold tracking-wider text-text-secondary shadow-[0_8px_24px_rgba(8,18,13,0.35)] hover:border-sage/60 hover:text-text-primary transition-all">
-          <span className="w-1.5 h-1.5 rounded-full bg-ivory animate-pulse" />
+        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-surface/60 border border-ivory/15 backdrop-blur-md text-[11px] font-semibold tracking-wider text-text-secondary shadow-[0_8px_24px_rgba(8,18,13,0.35)] hover:border-gold/45 hover:text-text-primary transition-all">
+          <span className="w-1.5 h-1.5 rounded-full bg-gold animate-pulse" />
           <span>• FULL STACK DEV •</span>
         </div>
       </motion.div>
@@ -72,8 +72,8 @@ export default function Hero() {
         animate={introComplete ? { opacity: 1, x: 0 } : { opacity: 0, x: 70 }}
         transition={{ delay: introComplete ? floatTagDelay + 0.1 : 0, duration: 0.4, ease: 'easeOut' }}
       >
-        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-surface/60 border border-ivory/15 backdrop-blur-md text-[11px] font-semibold tracking-wider text-text-secondary shadow-[0_8px_24px_rgba(8,18,13,0.35)] hover:border-sage/60 hover:text-text-primary transition-all">
-          <span className="w-1.5 h-1.5 rounded-full bg-ivory animate-pulse" />
+        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-surface/60 border border-ivory/15 backdrop-blur-md text-[11px] font-semibold tracking-wider text-text-secondary shadow-[0_8px_24px_rgba(8,18,13,0.35)] hover:border-gold/45 hover:text-text-primary transition-all">
+          <span className="w-1.5 h-1.5 rounded-full bg-gold animate-pulse" />
           <span>• PROBLEM SOLVER •</span>
         </div>
       </motion.div>
@@ -187,7 +187,7 @@ export default function Hero() {
               <a
                 href="/resume.pdf"
                 download
-                className="w-8.5 h-8.5 rounded-full border border-sage/40 bg-surface/55 backdrop-blur-md flex items-center justify-center text-text-secondary hover:border-ivory/70 hover:text-ivory hover:bg-forest/50 transition-all text-xs"
+                className="w-8.5 h-8.5 rounded-full border border-sage/45 bg-surface/55 backdrop-blur-md flex items-center justify-center text-text-secondary hover:border-gold/65 hover:text-gold hover:bg-forest/50 transition-all text-xs"
                 title="Download Resume"
               >
                 <svg
@@ -221,12 +221,12 @@ export default function Hero() {
           <div
             key={i}
             className={`rounded-full transition-all duration-500 ${i === 0
-              ? 'w-2 h-2 bg-ivory shadow-[0_0_8px_rgba(199,203,184,0.4)]'
+              ? 'w-2 h-2 bg-gold shadow-[0_0_6px_rgba(197,160,89,0.28)]'
               : 'w-1.5 h-1.5 bg-sage/40'
               }`}
           />
         ))}
-        <div className="w-[1px] h-6 bg-gradient-to-b from-sage/45 to-transparent mt-1" />
+        <div className="w-[1px] h-6 bg-gradient-to-b from-gold/40 to-transparent mt-1" />
       </motion.div>
     </section>
   )

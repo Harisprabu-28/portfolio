@@ -40,7 +40,7 @@ export default function Navbar() {
             duration={600}
             className="cursor-pointer flex items-center gap-2.5 group"
           >
-            <div className="w-9 h-9 rounded-lg bg-forest border border-sage/45 flex items-center justify-center shadow-[0_4px_14px_rgba(8,18,13,0.35)]">
+            <div className="w-9 h-9 rounded-lg bg-forest border border-gold/35 flex items-center justify-center shadow-[0_4px_14px_rgba(8,18,13,0.35)]">
               <span className="text-ivory font-extrabold text-sm tracking-tighter">HP</span>
             </div>
             <span className="text-text-primary font-bold text-sm tracking-[0.12em] uppercase group-hover:text-primary transition-colors">
@@ -109,7 +109,7 @@ export default function Navbar() {
                   offset={-80}
                   duration={600}
                   onClick={() => setMobileOpen(false)}
-                  className="text-xl font-bold tracking-[0.15em] uppercase text-text-secondary hover:text-primary transition-colors cursor-pointer"
+                  className="text-xl font-bold tracking-[0.15em] uppercase text-text-secondary hover:text-gold transition-colors cursor-pointer"
                 >
                   {link.label}
                 </Link>
@@ -118,7 +118,7 @@ export default function Navbar() {
             <motion.a
               href="/resume.pdf"
               download
-              className="mt-4 px-8 py-3 rounded-full bg-primary text-bg font-bold text-base tracking-wider uppercase"
+              className="mt-4 px-8 py-3 rounded-full bg-primary text-bg border border-gold/45 font-bold text-base tracking-wider uppercase"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.35 }}

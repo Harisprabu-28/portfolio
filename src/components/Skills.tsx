@@ -50,7 +50,7 @@ export default function Skills() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3, delay: i * 0.06 }}
                 >
-                  <Icon className="text-primary text-xl" />
+                  <Icon className="text-gold text-xl" />
                   <span>{skill.name}</span>
                 </motion.div>
               )
