@@ -23,12 +23,11 @@ export default function Hero() {
   const { introComplete } = useIntro()
 
   /* ─── Animation orchestration delays (relative to introComplete) ─── 
-   * Sequence: photo → name → tagline → floating tags → navbar → dots
+   * Sequence: photo → name → tagline → navbar → dots
    * Total ≈ 2.5s. Steps overlap slightly for quick, fluid feel.
    */
   const photoDelay = 0      // Step 2: Photo slides up (0.6s)
   const taglineDelay = 1.1    // Step 4: Tagline/proverbs fade in (0.4s)
-  const floatTagDelay = 1.3    // Step 5: Floating tags slide in from edges (0.4s each)
   const dotPagDelay = 1.9    // Step 7: Dot pagination fades in (0.3s)
   // Step 6 (navbar at ~1.7s) is handled in Navbar.tsx via the same context
 
@@ -51,32 +50,6 @@ export default function Hero() {
             'radial-gradient(ellipse 72% 62% at 50% 50%, transparent 25%, rgba(15, 31, 23, 0.65) 72%, #0F1F17 100%)',
         }}
       />
-
-      {/* ─── Left Mid-Screen Floating Tag (Step 5) ─── */}
-      <motion.div
-        className="hidden xl:flex absolute left-6 2xl:left-12 top-1/2 -translate-y-1/2 z-25 pointer-events-auto"
-        initial={{ opacity: 0, x: -70 }}
-        animate={introComplete ? { opacity: 1, x: 0 } : { opacity: 0, x: -70 }}
-        transition={{ delay: introComplete ? floatTagDelay : 0, duration: 0.4, ease: 'easeOut' }}
-      >
-        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-surface/60 border border-ivory/15 backdrop-blur-md text-[11px] font-semibold tracking-wider text-text-secondary shadow-[0_8px_24px_rgba(8,18,13,0.35)] hover:border-gold/45 hover:text-text-primary transition-all">
-          <span className="w-1.5 h-1.5 rounded-full bg-gold animate-pulse" />
-          <span>• FULL STACK DEV •</span>
-        </div>
-      </motion.div>
-
-      {/* ─── Right Mid-Screen Floating Tag (Step 5) ─── */}
-      <motion.div
-        className="hidden xl:flex absolute right-6 2xl:right-12 top-1/2 -translate-y-1/2 z-25 pointer-events-auto"
-        initial={{ opacity: 0, x: 70 }}
-        animate={introComplete ? { opacity: 1, x: 0 } : { opacity: 0, x: 70 }}
-        transition={{ delay: introComplete ? floatTagDelay + 0.1 : 0, duration: 0.4, ease: 'easeOut' }}
-      >
-        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-surface/60 border border-ivory/15 backdrop-blur-md text-[11px] font-semibold tracking-wider text-text-secondary shadow-[0_8px_24px_rgba(8,18,13,0.35)] hover:border-gold/45 hover:text-text-primary transition-all">
-          <span className="w-1.5 h-1.5 rounded-full bg-gold animate-pulse" />
-          <span>• PROBLEM SOLVER •</span>
-        </div>
-      </motion.div>
 
       {/* ─── Top-Left: Rotating Proverbs (Step 4 — tagline, isolated in HeroQuote) ─── */}
       <HeroQuote />
