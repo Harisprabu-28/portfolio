@@ -132,9 +132,8 @@ export default function Hero() {
               animate={introComplete ? { opacity: 1, x: 0 } : { opacity: 0, x: -30 }}
               transition={{ delay: introComplete ? taglineDelay : 0, duration: 0.4 }}
             >
-              <h2 className="text-base sm:text-lg md:text-xl font-semibold tracking-wide">
-                <span className="text-text-primary font-bold">Software</span>
-                <span className="ml-2 text-text-secondary italic font-light">Developer</span>
+              <h2 className="text-base sm:text-lg md:text-xl font-semibold tracking-wide text-text-primary">
+                Software Developer
               </h2>
             </motion.div>
 

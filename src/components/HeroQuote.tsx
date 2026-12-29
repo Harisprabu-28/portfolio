@@ -34,23 +34,21 @@ export default function HeroQuote() {
       animate={introComplete ? { opacity: 1, x: 0 } : { opacity: 0, x: -25 }}
       transition={{ delay: introComplete ? taglineDelay : 0, duration: 0.4, ease: 'easeOut' }}
     >
-      <div className="p-3 sm:p-3.5 rounded-xl bg-surface/55 border border-ivory/15 backdrop-blur-md shadow-[0_8px_28px_rgba(8,18,13,0.35),inset_0_1px_0_rgba(199,203,184,0.1)] hover:border-gold/40 transition-colors">
-        {/* Animated Proverb Text */}
-        <div className="overflow-hidden min-h-[50px] flex flex-col justify-center">
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={currentProverb}
-              initial={{ opacity: 0, y: 10, filter: 'blur(3px)' }}
-              animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-              exit={{ opacity: 0, y: -10, filter: 'blur(3px)' }}
-              transition={{ duration: 0.45, ease: EASE_CINE }}
-            >
-              <p className="text-xs sm:text-[13px] text-text-primary font-medium leading-snug italic">
-                "{proverbs[currentProverb]}"
-              </p>
-            </motion.div>
-          </AnimatePresence>
-        </div>
+      {/* Animated Proverb Text */}
+      <div className="overflow-hidden min-h-[50px] flex flex-col justify-center">
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={currentProverb}
+            initial={{ opacity: 0, y: 10, filter: 'blur(3px)' }}
+            animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
+            exit={{ opacity: 0, y: -10, filter: 'blur(3px)' }}
+            transition={{ duration: 0.45, ease: EASE_CINE }}
+          >
+            <p className="text-xs sm:text-[13px] text-text-primary font-medium leading-snug italic">
+              "{proverbs[currentProverb]}"
+            </p>
+          </motion.div>
+        </AnimatePresence>
       </div>
     </motion.div>
   )

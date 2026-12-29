@@ -40,9 +40,11 @@ export default function Navbar() {
             duration={600}
             className="cursor-pointer flex items-center gap-2.5 group"
           >
-            <div className="w-9 h-9 rounded-lg bg-forest border border-gold/35 flex items-center justify-center shadow-[0_4px_14px_rgba(8,18,13,0.35)]">
-              <span className="text-ivory font-extrabold text-sm tracking-tighter">HP</span>
-            </div>
+            <img
+              src="/favicon.png"
+              alt="HP Logo"
+              className="w-9 h-9 object-contain shrink-0"
+            />
             <span className="text-text-primary font-bold text-sm tracking-[0.12em] uppercase group-hover:text-primary transition-colors">
               Haris Prabu
             </span>
