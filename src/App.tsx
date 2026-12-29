@@ -1,5 +1,6 @@
 import { IntroProvider } from './context/IntroContext'
 import IntroAnimation from './components/IntroAnimation'
+import BrassCursor from './components/BrassCursor'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
@@ -14,6 +15,7 @@ export default function App() {
   return (
     <IntroProvider>
       <div className="min-h-screen page-ambient-bg text-text-primary overflow-x-hidden">
+        <BrassCursor />
         <IntroAnimation />
         <Navbar />
         <main>

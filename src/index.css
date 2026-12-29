@@ -383,3 +383,49 @@ body {
   color: var(--color-text-primary);
 }
 
+/* ===== Proverb Streaming Cursor ===== */
+@keyframes proverbCursorBlink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.proverb-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.05em;
+  margin-left: 3px;
+  vertical-align: -0.16em;
+  background-color: var(--color-gold);
+  box-shadow: 0 0 6px rgba(197, 160, 89, 0.35);
+  animation: proverbCursorBlink 0.9s steps(1, end) infinite;
+}
+
+/* ===== Custom Brass Cursor (fine pointer only) ===== */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  html.has-brass-cursor,
+  html.has-brass-cursor body,
+  html.has-brass-cursor a,
+  html.has-brass-cursor button,
+  html.has-brass-cursor [role="button"] {
+    cursor: none !important;
+  }
+
+  html.has-brass-cursor input,
+  html.has-brass-cursor textarea,
+  html.has-brass-cursor select,
+  html.has-brass-cursor [contenteditable="true"] {
+    cursor: text !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .proverb-cursor {
+    animation: none;
+    opacity: 0.75;
+  }
+}
+

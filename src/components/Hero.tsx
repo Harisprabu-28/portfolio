@@ -4,6 +4,7 @@ import { Link } from 'react-scroll'
 import { FaArrowRight } from 'react-icons/fa'
 import { useIntro } from '../context/IntroContext'
 import HeroQuote from './HeroQuote'
+import HeroClock from './HeroClock'
 
 /* ─── Name clip-path reveal variant (2.5s duration, 0.6s start delay) ─── */
 const nameVariants = {
@@ -179,6 +180,9 @@ export default function Hero() {
               </a>
             </motion.div>
           </div>
+
+          {/* ─── Lower Hero: Live Digital Clock with Brass Particles ─── */}
+          <HeroClock />
         </div>
       </div>
 
