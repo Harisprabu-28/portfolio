@@ -404,24 +404,6 @@ body {
   animation: proverbCursorBlink 0.9s steps(1, end) infinite;
 }
 
-/* ===== Custom Brass Cursor (fine pointer only) ===== */
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  html.has-brass-cursor,
-  html.has-brass-cursor body,
-  html.has-brass-cursor a,
-  html.has-brass-cursor button,
-  html.has-brass-cursor [role="button"] {
-    cursor: none !important;
-  }
-
-  html.has-brass-cursor input,
-  html.has-brass-cursor textarea,
-  html.has-brass-cursor select,
-  html.has-brass-cursor [contenteditable="true"] {
-    cursor: text !important;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .proverb-cursor {
     animation: none;

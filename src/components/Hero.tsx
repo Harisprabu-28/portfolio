@@ -55,6 +55,9 @@ export default function Hero() {
       {/* ─── Top-Left: Rotating Proverbs (Step 4 — tagline, isolated in HeroQuote) ─── */}
       <HeroQuote />
 
+      {/* ─── Top-Right: India Standard Time Digital Clock ─── */}
+      <HeroClock />
+
       {/* ─── Main Hero Content ─── */}
       <div className="relative z-10 flex-1 flex flex-col items-center justify-center px-4 sm:px-6">
 
@@ -180,9 +183,6 @@ export default function Hero() {
               </a>
             </motion.div>
           </div>
-
-          {/* ─── Lower Hero: Live Digital Clock with Brass Particles ─── */}
-          <HeroClock />
         </div>
       </div>
 

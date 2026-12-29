@@ -13,9 +13,10 @@ const proverbs = [
 const formattedProverbs = proverbs.map((text) => `"${text}"`)
 const longestProverb = formattedProverbs.reduce((a, b) => (a.length >= b.length ? a : b), '')
 
-const TYPING_INTERVAL_MS = 42
-const PAUSE_AFTER_TYPE_MS = 2200
-const FADE_OUT_MS = 320
+const TYPING_INTERVAL_MS = 125
+const SPACE_INTERVAL_MS = 110
+const PAUSE_AFTER_TYPE_MS = 2500
+const FADE_OUT_MS = 350
 const REDUCED_ROTATE_MS = 4000
 
 export default function HeroQuote() {
@@ -93,7 +94,7 @@ export default function HeroQuote() {
       })
     } else if (charCount < currentText.length) {
       const nextChar = currentText[charCount]
-      const charDelay = nextChar === ' ' ? 28 : TYPING_INTERVAL_MS
+      const charDelay = nextChar === ' ' ? SPACE_INTERVAL_MS : TYPING_INTERVAL_MS
       scheduleStep(charDelay, () => {
         if (!document.hidden) {
           setCharCount((prev) => prev + 1)
@@ -132,7 +133,7 @@ export default function HeroQuote() {
 
   return (
     <motion.div
-      className="absolute top-20 sm:top-24 left-4 sm:left-8 lg:left-12 z-30 max-w-[280px] sm:max-w-[340px]"
+      className="absolute top-20 sm:top-24 left-4 sm:left-8 lg:left-12 z-30 max-w-[205px] sm:max-w-[340px]"
       initial={{ opacity: 0, x: -25 }}
       animate={introComplete ? { opacity: 1, x: 0 } : { opacity: 0, x: -25 }}
       transition={{ delay: introComplete ? taglineDelay : 0, duration: 0.4, ease: 'easeOut' }}
