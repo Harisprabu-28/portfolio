@@ -1,6 +1,5 @@
 import { IntroProvider } from './context/IntroContext'
 import IntroAnimation from './components/IntroAnimation'
-import BrassAtmosphere from './components/BrassAtmosphere'
 import BrassCursor from './components/BrassCursor'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
@@ -15,29 +14,26 @@ import Footer from './components/Footer'
 export default function App() {
   return (
     <IntroProvider>
-      <div className="relative min-h-screen page-ambient-bg text-text-primary overflow-x-hidden">
-        <BrassAtmosphere />
+      <div className="min-h-screen page-ambient-bg text-text-primary overflow-x-hidden">
         <BrassCursor />
         <IntroAnimation />
         <Navbar />
-        <div className="relative z-10">
-          <main>
-            <Hero />
-            <div className="section-divider" />
-            <About />
-            <div className="section-divider" />
-            <Skills />
-            <div className="section-divider" />
-            <Projects />
-            <div className="section-divider" />
-            <Certifications />
-            <div className="section-divider" />
-            <Hackathons />
-            <div className="section-divider" />
-            <Contact />
-          </main>
-          <Footer />
-        </div>
+        <main>
+          <Hero />
+          <div className="section-divider" />
+          <About />
+          <div className="section-divider" />
+          <Skills />
+          <div className="section-divider" />
+          <Projects />
+          <div className="section-divider" />
+          <Certifications />
+          <div className="section-divider" />
+          <Hackathons />
+          <div className="section-divider" />
+          <Contact />
+        </main>
+        <Footer />
       </div>
     </IntroProvider>
   )
