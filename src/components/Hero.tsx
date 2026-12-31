@@ -5,6 +5,7 @@ import { FaArrowRight } from 'react-icons/fa'
 import { useIntro } from '../context/IntroContext'
 import HeroQuote from './HeroQuote'
 import HeroClock from './HeroClock'
+import { HeroMarbleVeins } from './MarbleVeins'
 
 /* ─── Name clip-path reveal variant (2.5s duration, 0.6s start delay) ─── */
 const nameVariants = {
@@ -39,8 +40,16 @@ export default function Hero() {
       aria-label="Haris Prabu — Software Developer"
       className="relative min-h-screen flex flex-col justify-center overflow-hidden bg-bg py-16 lg:py-0 select-none"
     >
-      {/* ─── Center Studio Spotlight Glow ─── */}
+      {/* ─── Deep Forest Marble Stone Base ─── */}
+      <div className="hero-marble-surface" />
+
+      {/* ─── Center Studio Radial Lighting ─── */}
       <div className="hero-spotlight" />
+
+      {/* ─── Kintsugi Antique-Brass Mineral Veins ─── */}
+      <HeroMarbleVeins />
+
+      {/* ─── Portrait Ambient Halo ─── */}
       <div className="hero-photo-halo" />
 
       {/* ─── Deep Forest Edge & Corner Vignette ─── */}
@@ -48,7 +57,7 @@ export default function Hero() {
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            'radial-gradient(ellipse 72% 62% at 50% 50%, transparent 25%, rgba(15, 31, 23, 0.65) 72%, #0F1F17 100%)',
+            'radial-gradient(ellipse 78% 68% at 50% 48%, transparent 38%, rgba(15, 31, 23, 0.48) 78%, #0F1F17 100%), linear-gradient(to bottom, transparent 86%, #0F1F17 100%)',
         }}
       />
 
@@ -121,7 +130,7 @@ export default function Hero() {
                   className="w-full h-full object-cover object-top"
                 />
                 {/* Bottom soft gradient dissolve */}
-                <div className="absolute bottom-0 left-0 right-0 h-14 lg:h-20 bg-gradient-to-t from-bg to-transparent pointer-events-none" />
+                <div className="absolute bottom-0 left-0 right-0 h-14 lg:h-20 bg-gradient-to-t from-bg/55 to-transparent pointer-events-none" />
               </div>
             </motion.div>
           </div>
