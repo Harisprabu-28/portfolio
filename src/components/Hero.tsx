@@ -37,7 +37,7 @@ export default function Hero() {
       id="hero"
       ref={heroRef}
       aria-label="Haris Prabu — Software Developer"
-      className="relative min-h-screen flex flex-col justify-center overflow-hidden bg-bg py-16 lg:py-0 select-none"
+      className="relative min-h-screen flex flex-col justify-center overflow-hidden bg-transparent py-16 lg:py-0 select-none"
     >
       {/* ─── Center Studio Spotlight Glow ─── */}
       <div className="hero-spotlight" />
@@ -48,7 +48,7 @@ export default function Hero() {
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            'radial-gradient(ellipse 72% 62% at 50% 50%, transparent 25%, rgba(15, 31, 23, 0.65) 72%, #0F1F17 100%)',
+            'radial-gradient(ellipse 72% 62% at 50% 50%, transparent 25%, rgba(15, 31, 23, 0.35) 72%, rgba(15, 31, 23, 0.62) 100%)',
         }}
       />
 
