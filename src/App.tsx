@@ -10,17 +10,15 @@ import Certifications from './components/Certifications'
 import Hackathons from './components/Hackathons'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
-import { PageMarbleVeins } from './components/MarbleVeins'
 
 export default function App() {
   return (
     <IntroProvider>
-      <div className="relative min-h-screen page-ambient-bg text-text-primary overflow-x-hidden">
-        <PageMarbleVeins />
+      <div className="min-h-screen page-ambient-bg text-text-primary overflow-x-hidden">
         <BrassCursor />
         <IntroAnimation />
         <Navbar />
-        <main className="relative z-10">
+        <main>
           <Hero />
           <div className="section-divider" />
           <About />
@@ -35,9 +33,7 @@ export default function App() {
           <div className="section-divider" />
           <Contact />
         </main>
-        <div className="relative z-10">
-          <Footer />
-        </div>
+        <Footer />
       </div>
     </IntroProvider>
   )

@@ -5,7 +5,6 @@ import { FaArrowRight } from 'react-icons/fa'
 import { useIntro } from '../context/IntroContext'
 import HeroQuote from './HeroQuote'
 import HeroClock from './HeroClock'
-import { HeroMarbleVeins } from './MarbleVeins'
 
 /* ─── Name clip-path reveal variant (2.5s duration, 0.6s start delay) ─── */
 const nameVariants = {
@@ -40,24 +39,21 @@ export default function Hero() {
       aria-label="Haris Prabu — Software Developer"
       className="relative min-h-screen flex flex-col justify-center overflow-hidden bg-bg py-16 lg:py-0 select-none"
     >
-      {/* ─── Deep Forest Marble Stone Base ─── */}
+      {/* ─── Deep Forest Marble Slab with Embedded Kintsugi Brass Veins ─── */}
       <div className="hero-marble-surface" />
 
       {/* ─── Center Studio Radial Lighting ─── */}
       <div className="hero-spotlight" />
 
-      {/* ─── Kintsugi Antique-Brass Mineral Veins ─── */}
-      <HeroMarbleVeins />
-
       {/* ─── Portrait Ambient Halo ─── */}
       <div className="hero-photo-halo" />
 
-      {/* ─── Deep Forest Edge & Corner Vignette ─── */}
+      {/* ─── Deep Forest Edge & Bottom Dissolve Vignette ─── */}
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            'radial-gradient(ellipse 78% 68% at 50% 48%, transparent 38%, rgba(15, 31, 23, 0.48) 78%, #0F1F17 100%), linear-gradient(to bottom, transparent 86%, #0F1F17 100%)',
+            'radial-gradient(ellipse 80% 70% at 50% 46%, transparent 42%, rgba(15, 31, 23, 0.36) 80%, rgba(15, 31, 23, 0.78) 100%), linear-gradient(to bottom, transparent 86%, #0F1F17 100%)',
         }}
       />
 
